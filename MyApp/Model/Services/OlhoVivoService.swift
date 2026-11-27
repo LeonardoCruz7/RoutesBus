@@ -20,6 +20,7 @@ class OlhoVivoService {
     private let baseURL = "https://sptrans.com.br"
     private let token = "0150c9a54a15dad7e7cfd8bb18e62400e680a035a2154e88a934a0ec121de94e"
     private var isAutenticado = false
+    
 
     func autenticar() async throws {
         guard let url = URL(string: "\(baseURL)/Login/Autenticar?token=\(token)") else {
